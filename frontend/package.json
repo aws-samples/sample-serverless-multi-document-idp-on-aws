@@ -12,46 +12,43 @@
     "generate-config": "./scripts/generate-config.sh"
   },
   "dependencies": {
-    "@angular/animations": "~22.2.2",
-    "@angular/cdk": "^22.2.2",
-    "@angular/common": "~22.2.2",
-    "@angular/compiler": "~22.2.2",
-    "@angular/core": "~22.2.2",
-    "@angular/forms": "~22.2.2",
-    "@angular/material": "^22.2.2",
-    "@angular/platform-browser": "~22.2.2",
-    "@angular/platform-browser-dynamic": "~22.2.2",
-    "@angular/router": "~22.2.2",
-    "@aws-amplify/ui-angular": "^5.3.3",
-    "aws-amplify": "^6.16.0",
+    "@angular/animations": "~22.3.4",
+    "@angular/cdk": "^22.3.4",
+    "@angular/common": "~22.3.4",
+    "@angular/compiler": "~22.3.4",
+    "@angular/core": "~22.3.4",
+    "@angular/forms": "~22.3.4",
+    "@angular/material": "^22.3.4",
+    "@angular/platform-browser": "~22.3.4",
+    "@angular/platform-browser-dynamic": "~22.3.4",
+    "@angular/router": "~22.3.4",
+    "@aws-amplify/ui-angular": "^6.0.3",
+    "aws-amplify": "^6.22.3",
     "rxjs": "~7.8.0",
-    "tslib": "^2.8.0",
-    "uuid": "^14.0.0",
-    "zone.js": "~0.15.0"
+    "tslib": "^2.9.1",
+    "uuid": "^14.0.3",
+    "zone.js": "~0.16.4"
   },
   "devDependencies": {
-    "@angular/build": "^22.2.2",
-    "@angular/cli": "~22.2.2",
-    "@angular/compiler-cli": "~22.2.2",
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "~22.3.2",
+    "@angular/compiler-cli": "~22.3.4",
     "@types/jest": "^30.0.0",
-    "@types/uuid": "^10.0.0",
     "jest": "^30.5.2",
-    "ts-jest": "^29.4.14",
+    "ts-jest": "^29.4.15",
     "typescript": "~6.0.0"
   },
   "description": "A full-stack serverless application for intelligent document processing using AWS Bedrock Data Automation.",
   "license": "MIT-0",
   "overrides": {
-    "tar": "^7.5.11",
-    "serialize-javascript": "^7.0.5",
-    "uuid": "^14.0.0",
-    "nanoid": "^3.3.18"
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.22"
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
     "fsevents@2.3.3": true,
-    "msgpackr-extract@3.0.4": true,
+    "msgpackr-extract@3.0.7": true,
     "esbuild@0.28.2": true,
-    "lmdb@3.5.6": true
+    "lmdb@3.5.9": true
   }
 }
